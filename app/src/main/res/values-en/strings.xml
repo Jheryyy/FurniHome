@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FurniHome</string>
+    <string name="app_tagline">Curated Furniture for Modern Homes</string>
+    <string name="menu_home">Catalog</string>
+    <string name="menu_cart">Cart</string>
+    <string name="menu_orders">Orders</string>
+    <string name="menu_profile">Profile</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to explore premium housing furniture collections</string>
+    <string name="register_title">Resident Sign Up</string>
+    <string name="register_subtitle">Complete your housing address for free delivery and assembly</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="label_name">Full Name</string>
+    <string name="label_phone">Phone / WhatsApp Number</string>
+    <string name="label_address">Full Housing Address</string>
+    <string name="hint_address">e.g. Grand Harmoni Residence Block C No. 12, Cibinong, Bogor</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Register Now</string>
+    <string name="dont_have_account">Don\'t have an account? Sign up here</string>
+    <string name="already_have_account">Already have an account? Sign in</string>
+
+    <!-- Catalog -->
+    <string name="search_hint">Search furniture, material, or house type...</string>
+    <string name="category_all">All</string>
+    <string name="category_sofa">Sofa</string>
+    <string name="category_meja">Table</string>
+    <string name="category_lemari">Cabinet</string>
+    <string name="category_kasur">Mattress</string>
+    <string name="category_bundle">Home Bundles</string>
+    <string name="stock_label">Stock: %1$d</string>
+    <string name="empty_catalog">No furniture found</string>
+    <string name="banner_title">Housing Furniture Service</string>
+    <string name="banner_desc">Free delivery and in-home assembly directly to your cluster</string>
+    <string name="bundle_section_title">Value Home Bundles</string>
+    <string name="catalog_section_title">Featured Collections</string>
+
+    <!-- Detail -->
+    <string name="product_detail">Furniture Details</string>
+    <string name="dimension_label">Dimensions (L x W x H)</string>
+    <string name="material_label">Material</string>
+    <string name="description_label">Product Description</string>
+    <string name="btn_add_to_cart">Add to Cart</string>
+    <string name="btn_buy_now">Buy Now</string>
+    <string name="feature_warranty">5-Year Warranty</string>
+    <string name="feature_delivery">Free Shipping</string>
+    <string name="feature_assembly">Free Assembly</string>
+    <string name="variant_label">Select Variant / Finish</string>
+    <string name="room_fit_title">Room Fit Checker</string>
+    <string name="reviews_title">Resident Reviews</string>
+    <string name="write_review">Write Review</string>
+
+    <!-- Wishlist -->
+    <string name="wishlist_title">My Wishlist</string>
+    <string name="empty_wishlist">No favorite furniture saved yet</string>
+
+    <!-- Cart -->
+    <string name="cart_title">Shopping Cart</string>
+    <string name="empty_cart">Your shopping cart is empty</string>
+    <string name="subtotal_label">Subtotal</string>
+    <string name="shipping_cost_label">Cluster Delivery Fee</string>
+    <string name="shipping_cost_free">FREE</string>
+    <string name="btn_checkout">Proceed to Checkout</string>
+    <string name="btn_clear_cart">Clear</string>
+    <string name="btn_start_shopping">Start Shopping</string>
+
+    <!-- Checkout -->
+    <string name="checkout_title">Order Confirmation</string>
+    <string name="delivery_address_section">Housing Delivery Address</string>
+    <string name="delivery_notes_label">Delivery Notes (Optional)</string>
+    <string name="delivery_notes_hint">e.g. Black gate house, notify cluster security if away</string>
+    <string name="delivery_schedule_section">Delivery &amp; Assembly Schedule</string>
+    <string name="promo_section">Resident Promo Code</string>
+    <string name="payment_method_section">Payment Method</string>
+    <string name="payment_transfer">Bank Transfer (BCA / Mandiri / BRI)</string>
+    <string name="payment_cod">Cash on Delivery (COD)</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="total_payment">Total Payment</string>
+    <string name="btn_confirm_order">Place Order Now</string>
+
+    <!-- Orders -->
+    <string name="orders_title">Order History</string>
+    <string name="empty_orders">No order history yet</string>
+    <string name="order_id_prefix">Order #%1$s</string>
+    <string name="order_date_prefix">Date: %1$s</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">My Profile</string>
+    <string name="menu_edit_profile">Edit Profile &amp; Address</string>
+    <string name="menu_wishlist">My Wishlist</string>
+    <string name="menu_settings">App Settings</string>
+    <string name="menu_admin_panel">FurniHome Admin Console</string>
+    <string name="menu_help">Help &amp; Customer Support</string>
+    <string name="menu_about">About FurniHome</string>
+    <string name="menu_warranty_policy">Warranty &amp; Assembly Policy</string>
+    <string name="btn_logout">Sign Out</string>
+
+    <string name="settings_title">App Settings</string>
+    <string name="edit_profile_title">Edit Resident Profile</string>
+
+    <!-- Admin -->
+    <string name="admin_title">FurniHome Admin</string>
+    <string name="admin_tab_overview">Overview</string>
+    <string name="admin_tab_orders">Orders</string>
+    <string name="admin_tab_catalog">Catalog</string>
+    <string name="admin_tab_promos">Promos</string>
+</resources>

@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme with Liquid Glass support. -->
+    <style name="Base.Theme.PenjualanFurniturePerumahan" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="android:statusBarColor">@color/background_fluid_start</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@drawable/bg_fluid_ambient</item>
+    </style>
+
+    <style name="Theme.PenjualanFurniturePerumahan" parent="Base.Theme.PenjualanFurniturePerumahan" />
+</resources>

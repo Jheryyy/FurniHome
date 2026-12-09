@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FurniHome</string>
+    <string name="app_tagline">Furnitur Pilihan Hunian Perumahan</string>
+    <string name="menu_home">Katalog</string>
+    <string name="menu_cart">Keranjang</string>
+    <string name="menu_orders">Riwayat</string>
+    <string name="menu_profile">Profil</string>
+
+    <!-- Auth -->
+    <string name="login_title">Selamat Datang Kembali</string>
+    <string name="login_subtitle">Masuk untuk menjelajahi koleksi furnitur perumahan terbaik</string>
+    <string name="register_title">Daftar Akun Penghuni</string>
+    <string name="register_subtitle">Lengkapi data untuk memudahkan pengiriman furnitur ke rumah Anda</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Kata Sandi</string>
+    <string name="label_name">Nama Lengkap</string>
+    <string name="label_phone">Nomor HP / WhatsApp</string>
+    <string name="label_address">Alamat Lengkap Perumahan</string>
+    <string name="hint_address">Contoh: Perumahan Grand Harmoni Blok C No. 12, RT 03/RW 08, Cibinong, Bogor</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar Sekarang</string>
+    <string name="dont_have_account">Belum punya akun? Daftar di sini</string>
+    <string name="already_have_account">Sudah punya akun? Masuk di sini</string>
+
+    <!-- Catalog -->
+    <string name="search_hint">Cari furnitur, bahan, atau tipe rumah...</string>
+    <string name="category_all">Semua</string>
+    <string name="category_sofa">Sofa</string>
+    <string name="category_meja">Meja</string>
+    <string name="category_lemari">Lemari</string>
+    <string name="category_kasur">Kasur</string>
+    <string name="category_bundle">Paket Rumah</string>
+    <string name="stock_label">Stok: %1$d</string>
+    <string name="empty_catalog">Furnitur tidak ditemukan</string>
+    <string name="banner_title">Layanan Furnitur Perumahan</string>
+    <string name="banner_desc">Gratis ongkos kirim dan instalasi perakitan langsung di hunian Anda</string>
+    <string name="bundle_section_title">Paket Hemat Isi Rumah</string>
+    <string name="catalog_section_title">Koleksi Furnitur Pilihan</string>
+
+    <!-- Detail -->
+    <string name="product_detail">Detail Furnitur</string>
+    <string name="dimension_label">Dimensi (P x L x T)</string>
+    <string name="material_label">Material Bahan</string>
+    <string name="description_label">Deskripsi Produk</string>
+    <string name="btn_add_to_cart">Keranjang</string>
+    <string name="btn_buy_now">Beli Sekarang</string>
+    <string name="feature_warranty">Garansi 5 Tahun</string>
+    <string name="feature_delivery">Bebas Ongkir</string>
+    <string name="feature_assembly">Gratis Rakit</string>
+    <string name="variant_label">Pilih Varian / Finishing</string>
+    <string name="room_fit_title">Cek Muat di Ruanganmu</string>
+    <string name="reviews_title">Ulasan Penghuni Cluster</string>
+    <string name="write_review">Tulis Ulasan</string>
+
+    <!-- Wishlist -->
+    <string name="wishlist_title">Favorit Saya</string>
+    <string name="empty_wishlist">Belum ada furnitur favorit yang disimpan</string>
+
+    <!-- Cart -->
+    <string name="cart_title">Keranjang Belanja</string>
+    <string name="empty_cart">Keranjang belanja Anda masih kosong</string>
+    <string name="subtotal_label">Subtotal Produk</string>
+    <string name="shipping_cost_label">Ongkos Kirim Perumahan</string>
+    <string name="shipping_cost_free">GRATIS</string>
+    <string name="btn_checkout">Lanjut ke Pembayaran</string>
+    <string name="btn_clear_cart">Kosongkan</string>
+    <string name="btn_start_shopping">Mulai Belanja</string>
+
+    <!-- Checkout -->
+    <string name="checkout_title">Konfirmasi Pesanan</string>
+    <string name="delivery_address_section">Alamat Pengiriman Perumahan</string>
+    <string name="delivery_notes_label">Catatan Pengiriman (Opsional)</string>
+    <string name="delivery_notes_hint">Contoh: Rumah pagar hitam, titip pos security jika tidak ada orang</string>
+    <string name="delivery_schedule_section">Jadwal Pengiriman &amp; Perakitan</string>
+    <string name="promo_section">Kode Promo Penghuni</string>
+    <string name="payment_method_section">Metode Pembayaran</string>
+    <string name="payment_transfer">Transfer Bank (BCA / Mandiri / BRI)</string>
+    <string name="payment_cod">Cash on Delivery (Bayar di Tempat)</string>
+    <string name="order_summary">Ringkasan Pesanan</string>
+    <string name="total_payment">Total Pembayaran</string>
+    <string name="btn_confirm_order">Kirim Pesanan Sekarang</string>
+
+    <!-- Orders -->
+    <string name="orders_title">Riwayat Pesanan</string>
+    <string name="empty_orders">Belum ada riwayat pesanan</string>
+    <string name="order_id_prefix">Order #%1$s</string>
+    <string name="order_date_prefix">Tanggal: %1$s</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profil Saya</string>
+    <string name="menu_edit_profile">Edit Profil &amp; Alamat</string>
+    <string name="menu_wishlist">Favorit Saya (Wishlist)</string>
+    <string name="menu_settings">Pengaturan Aplikasi</string>
+    <string name="menu_admin_panel">Panel Admin FurniHome</string>
+    <string name="menu_help">Layanan Bantuan &amp; CS</string>
+    <string name="menu_about">Tentang FurniHome</string>
+    <string name="menu_warranty_policy">Kebijakan Garansi &amp; Perakitan</string>
+    <string name="btn_logout">Keluar dari Akun</string>
+
+    <string name="settings_title">Pengaturan Aplikasi</string>
+    <string name="edit_profile_title">Edit Profil Penghuni</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Admin FurniHome</string>
+    <string name="admin_tab_overview">Ringkasan</string>
+    <string name="admin_tab_orders">Pesanan</string>
+    <string name="admin_tab_catalog">Katalog</string>
+    <string name="admin_tab_promos">Promo</string>
+</resources>

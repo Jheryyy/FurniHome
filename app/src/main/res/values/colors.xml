@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Theme Colors - Warm Luxury Furniture Palette -->
+    <color name="primary">#795548</color>
+    <color name="primary_dark">#4B2C20</color>
+    <color name="primary_light">#A98274</color>
+    <color name="primary_container">#EFEBE9</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#A1887F</color>
+    <color name="secondary_container">#D7CCC8</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="accent">#C77800</color>
+    <color name="background">#F4EFEA</color>
+    <color name="background_fluid_start">#FAF7F2</color>
+    <color name="background_fluid_mid">#F3ECE4</color>
+    <color name="background_fluid_end">#EAE1D7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#EDE7E1</color>
+    <color name="input_box_bg">#FFFFFF</color>
+    <color name="divider">#E3DBD2</color>
+    <color name="shimmer_base">#E6DED6</color>
+
+    <!-- Liquid Glass Theme Colors -->
+    <color name="glass_surface">#E6FFFFFF</color>
+    <color name="glass_surface_elevated">#F2FFFFFF</color>
+    <color name="glass_surface_subtle">#B3FFFFFF</color>
+    <color name="glass_stroke">#80FFFFFF</color>
+    <color name="glass_stroke_border">#2E795548</color>
+    <color name="glass_primary_tint">#1F795548</color>
+    <color name="glass_dark_card">#26000000</color>
+
+    <!-- Typography Colors -->
+    <color name="text_primary">#2A2421</color>
+    <color name="text_secondary">#6D645E</color>
+    <color name="text_hint">#9E968F</color>
+
+    <!-- Highlights & Status -->
+    <color name="rating_gold">#F59E0B</color>
+    <color name="badge_verified_bg">#E0F2FE</color>
+    <color name="badge_verified_text">#0369A1</color>
+    <color name="badge_bundle_bg">#FEF3C7</color>
+    <color name="badge_bundle_text">#B45309</color>
+
+    <!-- Order Status Colors -->
+    <color name="status_pending_bg">#FFF3E0</color>
+    <color name="status_pending_text">#E65100</color>
+
+    <color name="status_diproses_bg">#E1F5FE</color>
+    <color name="status_diproses_text">#0277BD</color>
+
+    <color name="status_dikirim_bg">#EDE7F6</color>
+    <color name="status_dikirim_text">#512DA8</color>
+
+    <color name="status_selesai_bg">#E8F5E9</color>
+    <color name="status_selesai_text">#2E7D32</color>
+
+    <color name="status_dibatalkan_bg">#FFEBEE</color>
+    <color name="status_dibatalkan_text">#C62828</color>
+
+    <color name="error">#B00020</color>
+    <color name="error_container">#FFEBEE</color>
+</resources>
